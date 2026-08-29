@@ -32,9 +32,7 @@ pipeline {
         stage('Docker Compilation Engine') {
             steps {
                 echo "Compiling system artifact image tag: v${IMAGE_TAG}..."
-                dir('app') {
                     sh "docker build -t ${IMAGE_NAME}:${IMAGE_TAG} -t ${IMAGE_NAME}:latest ."
-                }
             }
         }
         
