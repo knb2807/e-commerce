@@ -2,7 +2,7 @@ pipeline {
     agent any
     
     environment {
-        REGISTRY_CREDENTIALS_ID = 'dockerhub-login-token'
+        REGISTRY_CREDENTIALS_ID = 'docker-hub-credentials'
         IMAGE_NAME              = 'mrknb/ecommerce-pipeline'
         KUBE_DEPLOYMENT_FILE    = 'deployment.yaml'
         IMAGE_TAG               = "${BUILD_NUMBER}"
