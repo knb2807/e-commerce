@@ -1,6 +1,6 @@
 FROM python:3.10-slim
 
-WORKDIR /app
+WORKDIR /e-commerce
 
 # Optimize build layer caching for faster CI runs
 COPY requirements.txt .
